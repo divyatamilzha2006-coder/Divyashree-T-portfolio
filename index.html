@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}</style>
+<title>Divyashree portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Divyashree, a BSc Computer Science student and aspiring junior software engineer. A single black and white page with an introduction, projects, skills, education, certifications and email contact.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Dark hero, then labelled sections with cards and tags; monochrome */
+:root{--bg:#f6f6f6;--card:#fff;--fg:#0b0b0b;--muted:#5c5c5c;--line:#dedede;--inv:#0b0b0b;--invfg:#fff;--invmuted:#b9b9b9;color-scheme:light}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0}a{color:inherit}
+.top{background:var(--inv);color:var(--invfg);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;padding-block:20px;font-size:14px;border-bottom:1px solid #333}
+nav b{margin-right:auto;font:700 18px 'Space Grotesk',sans-serif}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+header{padding-block:72px 80px}
+h1{font-size:clamp(2.8rem,11vw,6.5rem);letter-spacing:-.045em}
+.role{font:500 clamp(1.15rem,3.5vw,1.6rem) 'Space Grotesk',sans-serif;margin-top:8px}
+.intro{max-width:52ch;margin-top:20px;color:var(--invmuted)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn,button{font:500 14px Inter,sans-serif;padding:12px 22px;border:1px solid var(--invfg);border-radius:4px;text-decoration:none;cursor:pointer;background:transparent;color:var(--invfg)}
+.btn.solid,button{background:var(--invfg);color:var(--inv)}
+section{padding-block:56px 0}h2{font-size:1.9rem;letter-spacing:-.02em;margin-bottom:24px}h3{font-size:1.15rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr))}
+.proj{border-top:4px solid var(--fg);transition:transform .2s}.proj:hover{transform:translateY(-4px)}
+.muted{color:var(--muted);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:99px;padding:3px 12px;font-size:14px}
+.certs{margin:0;padding:0;list-style:none}.certs li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding-block:12px;border-bottom:1px solid var(--line)}
+.contact{background:var(--inv);color:var(--invfg);border-radius:8px;padding:clamp(24px,6vw,48px);margin-block:64px 32px}
+.contact h2{margin-bottom:8px}.mail{font:500 clamp(.95rem,3.8vw,1.5rem) 'Space Grotesk',sans-serif;overflow-wrap:anywhere;user-select:all;margin-block:12px 20px}
+footer{padding-block:0 32px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.proj{transition:none}}
+</style>
+<div class="top"><div class="wrap">
+<nav aria-label="Sections"><b>D.</b><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<header><h1>Divyashree</h1><p class="role">Aspiring junior software engineer</p>
+<p class="intro">BSc Computer Science student in Tiruchirappalli, graduating in 2027. I work with Python, SQL, Django and REST APIs, and I like finding the root cause of a problem and writing down the fix.</p>
+<div class="btns"><a class="btn solid" href="#projects">View my projects</a><a class="btn" href="#contact">Contact me</a></div></header></div></div>
+<main class="wrap">
+<section id="projects"><h2>Projects</h2><div class="grid"><article class="card proj"><p class="muted">June 2026</p><h3>Digital Traffic Violation Tracker</h3><p>An application to record and track traffic violations digitally.</p></article><article class="card proj"><p class="muted">May 2026</p><h3>Smart Expense Tracker</h3><p>An application to log and monitor personal expenses.</p></article><article class="card proj"><p class="muted">April 2026</p><h3>Skin Disease Analyser</h3><p>A machine learning based tool to analyse skin disease images.</p></article></div></section>
+<section id="skills"><h2>Skills</h2><div class="grid two"><div class="card"><h3>Programming</h3><ul class="tags"><li>Python</li><li>SQL</li><li>Java (coursework)</li><li>C++ (coursework)</li></ul></div><div class="card"><h3>Web development</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Django</li><li>Django REST Framework</li><li>REST APIs</li></ul></div><div class="card"><h3>Data and machine learning</h3><ul class="tags"><li>MySQL</li><li>NumPy</li><li>Pandas</li><li>Scikit-learn</li><li>Data analysis</li></ul></div><div class="card"><h3>Strengths</h3><ul class="tags"><li>Problem solving</li><li>Documentation</li><li>Communication</li><li>Teamwork</li></ul></div></div></section>
+<section id="education"><h2>Education</h2><div class="card"><h3>BSc Computer Science</h3><p>Bishop Heber College (Autonomous), Tiruchirappalli</p><p class="muted">June 2024 to 2027 (expected) · CGPA 7.92</p></div></section>
+<section><h2>Certifications</h2><ul class="certs"><li><span>C++ Programming Language, Cybernut</span><span class="muted">Sep to Oct 2026</span></li><li><span>Java Programming Language, Cybernut</span><span class="muted">Dec 2025 to Jan 2026</span></li><li><span>Python Programming Language, Cybernut</span><span class="muted">Oct to Nov 2025</span></li><li><span>AI Intelligent Fundamentals</span><span class="muted"></span></li><li><span>Teamwork and Foundation</span><span class="muted"></span></li></ul></section>
+<section id="contact" class="contact"><h2>Let's talk</h2><p>I am looking for junior software engineer opportunities.</p><p class="mail" id="em">divyashreetamilzhamudhan@gmail.com</p><button id="cp">Copy email</button></section>
+<footer class="muted">Divyashree · Tiruchirappalli, Tamil Nadu</footer>
+</main>
+<script>
+const b=document.getElementById('cp'),e=document.getElementById('em');
+b.addEventListener('click',()=>{const f=()=>{getSelection().selectAllChildren(e);b.textContent='Selected, now copy it'};
+try{navigator.clipboard.writeText(e.textContent).then(()=>b.textContent='Copied',f)}catch(_){f()}});
+</script>
+
+</html>
